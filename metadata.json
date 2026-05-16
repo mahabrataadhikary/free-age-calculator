@@ -1,0 +1,6 @@
+{
+  "name": "Free Age Calculator",
+  "description": "Professional age and exam eligibility calculator for Indian aspirants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
